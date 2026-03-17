@@ -1,1 +1,3 @@
+# Ignore environment variable files and Docker ignore files
 .env
+.dockerignore
