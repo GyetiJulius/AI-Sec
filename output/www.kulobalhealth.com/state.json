@@ -1,0 +1,16 @@
+{
+  "domain": "www.kulobalhealth.com",
+  "phase_status": {
+    "subdomain_enum": true,
+    "alive_hosts": true,
+    "url_collection": true,
+    "dir_discovery": true,
+    "url_filtering": true,
+    "param_extraction": true,
+    "alive_params": true,
+    "nuclei_scan": true
+  },
+  "in_scope_domains": [
+    "www.kulobalhealth.com"
+  ]
+}

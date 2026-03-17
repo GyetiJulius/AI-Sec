@@ -1,0 +1,58 @@
+{
+  "target": "example.com",
+  "coverage_score": 0.0,
+  "gaps": [
+    "subdomains_count",
+    "alive_hosts_count",
+    "all_urls_count",
+    "params_count"
+  ],
+  "recommended_action": "recon",
+  "recommended_action_source": "llm",
+  "loop_count": 0,
+  "max_autonomy_cycles": 2,
+  "metrics_snapshot": {
+    "subdomains_count": 0,
+    "alive_hosts_count": 0,
+    "all_urls_count": 0,
+    "filtered_urls_count": 0,
+    "params_count": 0,
+    "alive_params_count": 0,
+    "findings_count": 0,
+    "high_value_candidates_count": 0
+  },
+  "heuristic": {
+    "recommended_action": "recon",
+    "gaps": [
+      "No alive hosts detected",
+      "Low endpoint coverage; crawling depth likely insufficient",
+      "No parameterized URLs extracted",
+      "No alive parameterized endpoints available for dynamic checks",
+      "No validated findings yet",
+      "No high-value endpoint candidates identified for targeted testing"
+    ]
+  },
+  "llm": {
+    "recommended_action": "recon",
+    "confidence": 0.96,
+    "rationale": "No reconnaissance data has been collected yet; without subdomains, alive hosts, URLs, or parameters we cannot proceed to crawling or vulnerability testing.",
+    "gaps": [
+      "subdomains_count",
+      "alive_hosts_count",
+      "all_urls_count",
+      "params_count"
+    ],
+    "raw": {
+      "recommended_action": "recon",
+      "confidence": 0.96,
+      "rationale": "No reconnaissance data has been collected yet; without subdomains, alive hosts, URLs, or parameters we cannot proceed to crawling or vulnerability testing.",
+      "gaps": [
+        "subdomains_count",
+        "alive_hosts_count",
+        "all_urls_count",
+        "params_count"
+      ]
+    }
+  },
+  "confidence_gate": 0.35
+}

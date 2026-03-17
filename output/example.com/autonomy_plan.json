@@ -1,0 +1,22 @@
+{
+  "run_subdomain_enum": true,
+  "run_dirsearch": true,
+  "run_vuln_scan": true,
+  "nuclei_severity": "high,critical",
+  "search_queries": [
+    "site:example.com intitle:\"index of\"",
+    "site:example.com filetype:pdf",
+    "site:example.com inurl:admin",
+    "site:example.com inurl:login",
+    "site:example.com ext:php | ext:asp | ext:aspx | ext:js",
+    "site:example.com \"api\" \"example.com\""
+  ],
+  "notes": [
+    "Begin with passive subdomain enumeration (crt.sh, DNSDumpster, etc.) before active probing.",
+    "Limit dirsearch depth to common directories (admin, api, login, upload, config) and use a modest wordlist to control request volume.",
+    "Run Nuclei with high and critical templates only; exclude low/medium to reduce false positives and noise.",
+    "Prioritize testing parameterized endpoints discovered via crawling and search queries; focus on GET/POST parameters that reflect input.",
+    "Implement rate limiting (e.g., 2 req/sec) and respect robots.txt to avoid triggering WAF blocks.",
+    "Log all findings and de\u2011duplicate before manual verification to keep scan cost low."
+  ]
+}

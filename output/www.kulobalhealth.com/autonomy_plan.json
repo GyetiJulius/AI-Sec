@@ -1,0 +1,35 @@
+{
+  "run_subdomain_enum": true,
+  "run_dirsearch": true,
+  "run_vuln_scan": true,
+  "nuclei_severity": "medium,high,critical",
+  "search_queries": [
+    "site:kulobalhealth.com intitle:login",
+    "site:kulobalhealth.com inurl:admin",
+    "site:kulobalhealth.com inurl:dashboard",
+    "site:kulobalhealth.com inurl:api",
+    "site:kulobalhealth.com filetype:php inurl:id=",
+    "site:kulobalhealth.com filetype:aspx inurl:id=",
+    "site:kulobalhealth.com inurl:.well-known",
+    "site:kulobalhealth.com inurl:sitemap.xml",
+    "site:kulobalhealth.com inurl:robots.txt",
+    "kulobalhealth.com tech stack",
+    "kulobalhealth.com wordpress",
+    "kulobalhealth.com \"Powered by\"",
+    "kulobalhealth.com \"ASP.NET\"",
+    "kulobalhealth.com \"PHP\"",
+    "kulobalhealth.com \"login\" \"reset\"",
+    "kulobalhealth.com \"api/v1\"",
+    "kulobalhealth.com \"swagger\"",
+    "kulobalhealth.com \"openapi\""
+  ],
+  "notes": [
+    "Start with passive subdomain enumeration (crt.sh, DNSDumpster, public CT logs) to keep noise low.",
+    "Run dirsearch with a focused wordlist (common admin, api, health, patient, portal, static, assets) and limit depth to 2 to reduce scan cost.",
+    "Prioritize scanning parameterized endpoints discovered via search queries and sitemap/robots parsing.",
+    "Use Nuclei with templates limited to medium, high, and critical severity to avoid low\u2011severity false positives.",
+    "Throttle requests (e.g., 2\u20115 rps) and respect robots.txt to stay within responsible disclosure guidelines.",
+    "Log all discovered URLs and parameters for manual validation before reporting.",
+    "If a bug bounty program is not publicly listed, treat the target as out\u2011of\u2011scope for public disclosure; only perform testing if explicit permission is obtained."
+  ]
+}

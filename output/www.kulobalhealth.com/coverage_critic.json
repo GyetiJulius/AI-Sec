@@ -1,0 +1,47 @@
+{
+  "target": "www.kulobalhealth.com",
+  "coverage_score": 0.9,
+  "gaps": [
+    "limited payload depth in vulnerability testing",
+    "absence of authenticated session scanning"
+  ],
+  "recommended_action": "reloop",
+  "recommended_action_source": "llm",
+  "loop_count": 2,
+  "max_autonomy_cycles": 2,
+  "metrics_snapshot": {
+    "subdomains_count": 1,
+    "alive_hosts_count": 1,
+    "all_urls_count": 201,
+    "filtered_urls_count": 90,
+    "params_count": 66,
+    "alive_params_count": 66,
+    "findings_count": 0,
+    "high_value_candidates_count": 66
+  },
+  "heuristic": {
+    "recommended_action": "report",
+    "gaps": [
+      "No validated findings yet"
+    ]
+  },
+  "llm": {
+    "recommended_action": "reloop",
+    "confidence": 0.66,
+    "rationale": "No findings despite 66 high\u2011value parameters; additional crawling may uncover hidden endpoints or new parameters that current coverage missed.",
+    "gaps": [
+      "limited payload depth in vulnerability testing",
+      "absence of authenticated session scanning"
+    ],
+    "raw": {
+      "recommended_action": "reloop",
+      "confidence": 0.66,
+      "rationale": "No findings despite 66 high\u2011value parameters; additional crawling may uncover hidden endpoints or new parameters that current coverage missed.",
+      "gaps": [
+        "limited payload depth in vulnerability testing",
+        "absence of authenticated session scanning"
+      ]
+    }
+  },
+  "confidence_gate": 0.35
+}
